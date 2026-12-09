@@ -45,10 +45,12 @@ desktop.ini
 data_latih/train/
 data_latih/val/
 data_latih/test/
+data_validasi/test/
+data_validasi/val/
+data_test
 *.zip
 *.tar.gz
 *.7z
-!data_latih/*.csv
 
 
 *.pth

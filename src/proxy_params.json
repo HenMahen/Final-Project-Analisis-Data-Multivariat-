@@ -1,0 +1,7 @@
+{
+ "shear": 18.0,
+ "elastic": 0.0,
+ "blur": 0.0,
+ "dilate": 1,
+ "note": "Dihasilkan dari kalibrasi diag6: profil stress test v1 (acc=0.9738, frac_conf<0.9=0.0581) paling dekat dengan data validasi resmi (acc=0.92, frac_conf<0.9=0.1010)."
+}

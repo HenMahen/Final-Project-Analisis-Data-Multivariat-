@@ -1,0 +1,27 @@
+{
+  "total_test_samples": 2902,
+  "mean_confidence": 0.823819251922309,
+  "median_confidence": 0.9406695067882538,
+  "fraction_confidence_below_0_9": 0.38800827015851136,
+  "class_distribution": {
+    "0": 34,
+    "1": 339,
+    "2": 346,
+    "3": 304,
+    "4": 273,
+    "5": 126,
+    "6": 372,
+    "7": 202,
+    "8": 193,
+    "9": 137,
+    "10": 297,
+    "11": 110,
+    "12": 60,
+    "13": 94,
+    "14": 15
+  },
+  "checkpoints_used": [
+    "resnet_fold1_best.pth"
+  ],
+  "use_tta": false
+}

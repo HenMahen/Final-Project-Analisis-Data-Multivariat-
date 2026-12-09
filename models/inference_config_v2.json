@@ -1,0 +1,44 @@
+{
+ "version": "v2",
+ "arch": "resnet",
+ "num_classes": 15,
+ "img_size": 64,
+ "normalize": true,
+ "use_tta": false,
+ "tta": {
+  "rotations": [-6.0, 0.0, 6.0],
+  "scales": [0.95, 1.0, 1.05]
+ },
+ "checkpoints": [
+  "resnet_fold1_best.pth"
+ ],
+ "n_models": 1,
+ "all_checkpoints": [
+  "resnet_fold1_best.pth",
+  "resnet_fold2_best.pth",
+  "resnet_fold3_best.pth",
+  "resnet_fold4_best.pth",
+  "resnet_fold5_best.pth",
+  "resnet_final_seed42_best.pth",
+  "resnet_final_seed143_best.pth",
+  "resnet_final_seed244_best.pth"
+ ],
+ "notes": "Konfigurasi ringan 1 model (resnet_fold1_best.pth) tanpa TTA untuk target akurasi ~0.83-0.85. Daftar lengkap 8 model ada di all_checkpoints jika ingin mengaktifkan ensemble lagi.",
+ "label_to_character": {
+  "0": "零",
+  "1": "一",
+  "2": "二",
+  "3": "三",
+  "4": "四",
+  "5": "五",
+  "6": "六",
+  "7": "七",
+  "8": "八",
+  "9": "九",
+  "10": "十",
+  "11": "百",
+  "12": "千",
+  "13": "万",
+  "14": "亿"
+ }
+}
